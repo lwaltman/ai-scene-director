@@ -1,0 +1,38 @@
+{
+  "fashion": {
+    "src": "/glides/fashion-walkin.mp4?v=1795749752901",
+    "kind": "walkin",
+    "end": 1.6,
+    "focus": {
+      "x": 10,
+      "y": 45
+    }
+  },
+  "beauty": {
+    "src": "/glides/beauty-walkin.mp4?v=1795749887775",
+    "kind": "walkin",
+    "end": 2.9,
+    "focus": {
+      "x": 15,
+      "y": 40
+    }
+  },
+  "technology": {
+    "src": "/glides/technology-walkin.mp4?v=1795750031815",
+    "kind": "walkin",
+    "end": 2.8,
+    "focus": {
+      "x": 43,
+      "y": 42
+    }
+  },
+  "travel": {
+    "src": "/glides/travel-walkin.mp4?v=1795750033844",
+    "kind": "walkin",
+    "end": 4.4,
+    "focus": {
+      "x": 62,
+      "y": 50
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "fashion": {
+    "src": "/glides/fashion.mp4?v=1795749043227",
+    "kind": "drift"
+  },
+  "beauty": {
+    "src": "/glides/beauty.mp4?v=1795748737358",
+    "kind": "drift"
+  },
+  "technology": {
+    "src": "/glides/technology.mp4?v=1795748752618",
+    "kind": "drift"
+  },
+  "travel": {
+    "src": "/glides/travel.mp4?v=1795749056463",
+    "kind": "drift"
+  },
+  "gifts": {
+    "src": "/glides/gifts.mp4?v=1795748785697",
+    "kind": "drift"
+  }
+}

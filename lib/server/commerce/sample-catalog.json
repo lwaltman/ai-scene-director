@@ -1,0 +1,43 @@
+{
+  "note": "Sample data for phase 1. Every merchant, product, price and offer here is fictional and is labelled as sample data in the UI. Replace this provider with the SimplyCodes MCP adapter and a real product source.",
+  "merchants": [
+    { "id": "maison-verglas", "name": "Maison Verglas" },
+    { "id": "rosee-co", "name": "Rosée & Co." },
+    { "id": "lumen-gallery", "name": "Lumen Gallery" },
+    { "id": "northlight-audio", "name": "Northlight Audio" },
+    { "id": "alpenglow", "name": "Alpenglow Outfitters" },
+    { "id": "voyageur", "name": "Voyageur Luggage" },
+    { "id": "gilded-parcel", "name": "The Gilded Parcel" }
+  ],
+  "offers": [
+    { "id": "offer-verglas-10", "merchantId": "maison-verglas", "title": "10% off your first order", "kind": "percent", "value": 10, "minSpend": 0, "code": "SAMPLE-VERGLAS10", "verified": false, "checkedHoursAgo": 70, "successRate": 54 },
+    { "id": "offer-rosee-ship", "merchantId": "rosee-co", "title": "Free express shipping", "kind": "shipping", "value": 0, "minSpend": 0, "code": "SAMPLE-ROSEESHIP", "verified": true, "checkedHoursAgo": 3, "successRate": 97 },
+    { "id": "offer-lumen-15", "merchantId": "lumen-gallery", "title": "15% off cameras and tablets", "kind": "percent", "value": 15, "minSpend": 0, "code": "SAMPLE-LUMEN15", "verified": true, "checkedHoursAgo": 2, "successRate": 92 },
+    { "id": "offer-alpenglow-20", "merchantId": "alpenglow", "title": "20% off winter travel", "kind": "percent", "value": 20, "minSpend": 0, "code": "SAMPLE-ALPEN20", "verified": true, "checkedHoursAgo": 1, "successRate": 95 },
+    { "id": "offer-voyageur-40", "merchantId": "voyageur", "title": "$40 off orders of $250 or more", "kind": "amount", "value": 40, "minSpend": 250, "code": "SAMPLE-VOYAGE40", "verified": true, "checkedHoursAgo": 5, "successRate": 88 },
+    { "id": "offer-gilded-25", "merchantId": "gilded-parcel", "title": "25% off orders of $50 or more", "kind": "percent", "value": 25, "minSpend": 50, "code": "SAMPLE-GILDED25", "verified": true, "checkedHoursAgo": 4, "successRate": 90 }
+  ],
+  "products": [
+    { "id": "f-scarf", "category": "fashion", "merchantId": "maison-verglas", "name": "Ivory Cashmere Wrap", "price": 128, "blurb": "A heavy, fringed cashmere wrap in winter ivory.", "tags": ["cashmere", "scarf", "cozy", "her", "classic", "warm"], "imagePrompt": "a folded ivory cashmere wrap scarf with fringed ends" },
+    { "id": "f-bag", "category": "fashion", "merchantId": "maison-verglas", "name": "Burgundy Top-Handle Bag", "price": 295, "blurb": "Structured burgundy leather with a gold clasp.", "tags": ["handbag", "leather", "luxury", "her", "statement"], "imagePrompt": "a structured burgundy leather top-handle handbag with a gold clasp" },
+    { "id": "f-pearls", "category": "fashion", "merchantId": "maison-verglas", "name": "Freshwater Pearl Strand", "price": 210, "blurb": "A hand-knotted strand of freshwater pearls.", "tags": ["jewellery", "jewelry", "pearls", "luxury", "her", "classic"], "imagePrompt": "a strand of freshwater pearls necklace displayed on a black velvet bust" },
+
+    { "id": "b-parfum", "category": "beauty", "merchantId": "rosee-co", "name": "Eau de Minuit Parfum", "price": 145, "blurb": "Amber, rose and cold night air, 50 ml.", "tags": ["perfume", "fragrance", "luxury", "her", "romantic"], "imagePrompt": "an elegant faceted glass perfume bottle with a gold cap and pale amber liquid" },
+    { "id": "b-palette", "category": "beauty", "merchantId": "rosee-co", "name": "Winter Rose Eye Palette", "price": 64, "blurb": "Twelve rose and champagne shades in a mirrored case.", "tags": ["makeup", "palette", "beauty", "her", "under 100"], "imagePrompt": "an open eyeshadow palette with twelve rose, plum and champagne shades in a rose gold mirrored case" },
+    { "id": "b-ritual", "category": "beauty", "merchantId": "rosee-co", "name": "Skincare Ritual Set", "price": 120, "blurb": "Cleanser, serum and night cream, boxed.", "tags": ["skincare", "self-care", "wellness", "gift set", "spa"], "imagePrompt": "a boxed skincare gift set with three pale pink bottles and jars in a blush presentation box" },
+
+    { "id": "t-camera", "category": "technology", "merchantId": "lumen-gallery", "name": "Aurora X20 Travel Camera", "price": 279, "blurb": "A pocketable camera with a fast lens for low light.", "tags": ["camera", "photography", "photo", "travel", "creative", "gadget"], "imagePrompt": "a compact black digital travel camera with a silver lens ring, with no logo or lettering" },
+    { "id": "t-headphones", "category": "technology", "merchantId": "northlight-audio", "name": "Halo Wireless Headphones", "price": 249, "blurb": "Over-ear, noise-cancelling, thirty hours per charge.", "tags": ["headphones", "music", "audio", "travel", "commute", "gadget"], "imagePrompt": "a pair of matte black over-ear wireless headphones with soft ear cushions, with no logo" },
+    { "id": "t-tablet", "category": "technology", "merchantId": "lumen-gallery", "name": "Slate 11 Tablet", "price": 329, "blurb": "An 11-inch tablet for editing photos on the move.", "tags": ["tablet", "photo editing", "photography", "work", "gadget", "reading"], "imagePrompt": "a thin silver tablet computer standing upright showing a snowy mountain photograph, with no logo" },
+
+    { "id": "w-carryon", "category": "travel", "merchantId": "voyageur", "name": "Aluminium Carry-On 21", "price": 285, "blurb": "A ribbed aluminium cabin case with silent wheels.", "tags": ["luggage", "suitcase", "travel", "flight", "weekend"], "imagePrompt": "a ribbed champagne-silver aluminium carry-on suitcase with a telescopic handle, with no logo" },
+    { "id": "w-parka", "category": "travel", "merchantId": "alpenglow", "name": "Summit Down Parka", "price": 340, "blurb": "Cream down parka with a faux-fur hood.", "tags": ["coat", "parka", "ski", "winter", "outdoors", "warm"], "imagePrompt": "a cream quilted down parka with a faux fur trimmed hood on a mannequin torso" },
+    { "id": "w-weekender", "category": "travel", "merchantId": "alpenglow", "name": "Leather Weekender", "price": 260, "blurb": "Tan full-grain leather, sized for two nights away.", "tags": ["bag", "weekender", "travel", "leather", "weekend", "road trip"], "imagePrompt": "a tan full-grain leather weekender duffel bag with buckled straps" },
+    { "id": "w-journal", "category": "travel", "merchantId": "alpenglow", "name": "Travel Photo Journal Kit", "price": 48, "blurb": "Linen journal, photo corners and a brass pen.", "tags": ["journal", "photography", "photo", "travel", "memories", "under 100", "creative"], "imagePrompt": "a linen-bound travel journal with a brass pen, photo corners and a few printed landscape photographs beside it" },
+
+    { "id": "g-globe", "category": "gifts", "merchantId": "gilded-parcel", "name": "Hand-Blown Snow Globe", "price": 58, "blurb": "A glass globe with a tiny snowed-in pine forest.", "tags": ["snow globe", "decor", "keepsake", "festive", "under 100", "anyone"], "imagePrompt": "a glass snow globe on a gold base containing tiny snow-covered pine trees" },
+    { "id": "g-bear", "category": "gifts", "merchantId": "gilded-parcel", "name": "Heirloom Teddy Bear", "price": 72, "blurb": "Honey mohair with a red velvet scarf.", "tags": ["teddy", "plush", "kids", "child", "keepsake", "under 100"], "imagePrompt": "a classic honey-coloured mohair teddy bear wearing a red velvet scarf" },
+    { "id": "g-candles", "category": "gifts", "merchantId": "gilded-parcel", "name": "Winter Candle Trio", "price": 46, "blurb": "Fir, clove and smoked amber in gold glass.", "tags": ["candles", "home", "cozy", "host", "under 100", "anyone"], "imagePrompt": "three scented candles in gold mercury glass jars, one lit" },
+    { "id": "g-throw", "category": "gifts", "merchantId": "gilded-parcel", "name": "Cable-Knit Throw", "price": 95, "blurb": "A cream wool throw for the end of the sofa.", "tags": ["blanket", "throw", "home", "cozy", "host", "under 100"], "imagePrompt": "a folded cream cable-knit wool throw blanket with tassels" }
+  ]
+}

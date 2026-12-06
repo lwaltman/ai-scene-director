@@ -1,6 +1,6 @@
-import { GoogleGenAI } from "@google/genai";
 import { NextResponse } from "next/server";
 
+import { googleImageClient } from "@/lib/server/google-image-client";
 import {
   NANO_BANANA_MODEL,
   NANO_BANANA_PROMPT,
@@ -11,10 +11,10 @@ const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
 export const runtime = "nodejs";
 
 export async function POST(request: Request) {
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey) {
+  const ai = googleImageClient();
+  if (!ai) {
     return NextResponse.json(
-      { error: "GEMINI_API_KEY is not configured" },
+      { error: "Neither VERTEX_PROJECT nor GEMINI_API_KEY is configured" },
       { status: 500 },
     );
   }
@@ -32,7 +32,6 @@ export async function POST(request: Request) {
   }
 
   try {
-    const ai = new GoogleGenAI({ apiKey });
     const response = await ai.models.generateContent({
       model: NANO_BANANA_MODEL,
       contents: [

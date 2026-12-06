@@ -1,16 +1,15 @@
-import { SceneDirector } from "@/components/scene-director";
+import type { Metadata } from "next";
+
+import { RelicHunters } from "@/components/relic/relic-hunters";
+
+import "./relic.css";
+
+export const metadata: Metadata = {
+  title: "Neon Protocol: Relic Hunters",
+  description:
+    "An action-adventure game where every expedition can uncover treasure with real-world value. Enter the rift, explore the unknown, recover the relic.",
+};
 
 export default function Home() {
-  return (
-    <main className="sd-page">
-      <header className="sd-header">
-        <h1>AI Scene Director</h1>
-        <p>
-          A live, continuously generated film. Investigate, manipulate, and
-          intervene, and an AI director decides what happens next.
-        </p>
-      </header>
-      <SceneDirector />
-    </main>
-  );
+  return <RelicHunters />;
 }
